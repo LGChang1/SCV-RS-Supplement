@@ -1,0 +1,6 @@
+variant,Pr50_pct,PCSC_pct,Rel_PCSC_pct,IQR_pct
+Without CLIP,78.6,62.8,52.5,75.4
+Without SigLIP,79.0,64.2,54.0,76.8
+Without ConvNeXt-CLIP,79.1,64.6,54.4,77.0
+Without DINOv2,78.3,62.1,51.7,74.9
+SCV-RS,79.6,65.9,55.4,78.2

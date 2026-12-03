@@ -1,0 +1,29 @@
+setting,value
+Default maximum candidates,100
+Positive candidate,IoU >= 0.5
+Negative candidate,IoU < 0.3
+Ignored interval,0.3 <= IoU < 0.5
+Sampled positive to negative ratio,1:1
+Counterfactual loss weight,1.0
+Optimizer,AdamW
+LoRA learning rate,0.00002
+New-module learning rate,0.0001
+Weight decay,0.01
+Scheduler,Cosine decay
+Warm-up,5%
+Global batch size,16
+Epochs,12
+Precision,BF16
+Gradient clipping,1.0
+LoRA rank,16
+LoRA alpha,32
+LoRA dropout,0.05
+LoRA target projections,"q, k, v, o"
+Random seeds,"42, 123, 2027"
+Visual projection width,512
+Fusion,Normalize projected features and fuse using a two-layer MLP
+Multiple positives for verification,All positive candidates
+Positive candidate for counterfactual loss,Highest-IoU positive
+Self pairs in relation aggregation,Exclude i = j
+Threshold selection,Maximize validation PCSC subject to retaining at least 98% of maximum validation Pr@0.5
+Default SCV-RS threshold,0.85

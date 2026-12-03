@@ -1,0 +1,4 @@
+dataset,oracle_recall_pct,conditional_Pr50_pct,end_to_end_Pr50_pct,no_valid_candidate_pct,valid_candidate_selection_failure_pct
+RRSIS-D,92.4,86.1,79.6,7.6,12.8
+RefSegRS,95.1,91.2,86.7,4.9,8.4
+RISBench,92.0,86.3,79.4,8.0,12.6

@@ -1,0 +1,9 @@
+method,CF_supervision,Pr50_pct,PCSC_pct,IQR_pct,origin
+GSVA,No,71.5,44.8,61.5,Paper Table 1
+GSVA,Yes,71.3,55.6,69.8,Supplement
+RAS,No,76.8,51.2,59.6,Paper Table 1
+RAS,Yes,76.6,59.4,70.1,Supplement
+RSRefSeg2,No,80.2,41.3,NR,Paper Table 1
+RSRefSeg2,Yes,79.9,53.0,NR,Supplement
+Holistic Verifier,Yes,78.9,53.8,66.0,Paper Table 2
+SCV-RS,Yes,79.6,65.9,78.2,Paper Tables 1 and 2

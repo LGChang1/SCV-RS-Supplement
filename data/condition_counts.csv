@@ -1,0 +1,4 @@
+dataset,object_pairs,position_pairs,relation_pairs,total_pairs
+RRSIS-D,1567,1044,870,3481
+RefSegRS,818,545,454,1817
+RISBench,7272,4848,4039,16159

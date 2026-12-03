@@ -1,0 +1,3 @@
+variant,Pr50_mean_pct,Pr50_spread_pp,PCSC_mean_pct,PCSC_spread_pp,Rel_PCSC_mean_pct,Rel_PCSC_spread_pp,IQR_mean_pct,IQR_spread_pp
+Holistic Verifier,78.9,0.4,53.8,0.6,42.5,0.8,66.0,0.9
+SCV-RS,79.6,0.3,65.9,0.5,55.4,0.7,78.2,0.6

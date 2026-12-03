@@ -1,0 +1,5 @@
+method,standard_successes,paraphrase_successes,pairs,standard_pct,paraphrase_pct,change_pp
+GSVA + CF,168,153,300,56.0,51.0,-5.0
+RAS + CF,180,166,300,60.0,55.3,-4.7
+Holistic Verifier,163,149,300,54.3,49.7,-4.7
+SCV-RS,200,187,300,66.7,62.3,-4.3

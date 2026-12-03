@@ -1,0 +1,5 @@
+method,mean_IQR_pct,reported_dispersion_pp,seeds
+RIS-DMMI,48.3,0.7,3
+GSVA,61.5,0.7,3
+RAS,59.6,0.6,3
+SCV-RS,78.2,0.6,3

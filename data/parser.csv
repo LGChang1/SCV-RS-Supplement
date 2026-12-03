@@ -1,0 +1,10 @@
+measure,value_pct
+Coverage,98.6
+Active-slot macro-F1,97.1
+Exact structure accuracy,93.8
+OBJ accuracy,99.0
+ATTR accuracy,96.8
+POS accuracy,98.2
+REF accuracy,94.6
+REL accuracy,97.8
+COMP accuracy,95.4

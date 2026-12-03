@@ -1,0 +1,16 @@
+measure,value,unit
+Total parameters,15.0,"billion, approximate"
+Frozen parameters,14.95,"billion, approximate"
+Trainable parameters,50,"million, approximate"
+Trainable share,0.33,"percent, approximate"
+Default candidate cap,100,masks per image
+Mean effective candidate count,84,masks per image
+First image-query FLOPs,1.42,"trillion FLOPs, approximate"
+Cached additional-query FLOPs,0.41,"trillion FLOPs, approximate"
+Inference peak memory,41,"GB, approximate"
+LoRA training peak memory,67,"GB, approximate"
+Test GPU,NVIDIA A100 80 GB,device
+Image preprocessing,0.63,seconds per image
+Query verification,0.40,seconds per query
+First end-to-end query,1.03,seconds
+Additional cached query,0.40,seconds

@@ -1,0 +1,4 @@
+dataset,mIoU_pct,oIoU_pct,Pr50_pct,Pr60_pct,Pr70_pct,Pr80_pct,Pr90_pct
+RRSIS-D,69.0,79.1,79.6,74.8,67.0,53.2,28.5
+RefSegRS,75.6,82.8,86.7,82.6,75.8,62.1,36.2
+RISBench,69.4,78.7,79.4,75.0,67.5,54.3,30.6

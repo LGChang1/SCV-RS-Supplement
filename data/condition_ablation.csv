@@ -1,0 +1,7 @@
+method,object_pct,position_pct,relation_pct,overall_pct,aggregation_note
+GSVA,49.6,46.0,34.8,44.8,Reported percentage
+Holistic Verifier,59.3,55.0,42.5,53.8,Reported percentage
+Without reference grounding,70.8,67.7,38.6,61.8,Reported percentage
+Uniform fusion,65.3,62.7,50.7,60.9,Reported percentage
+Without CF learning,51.2,47.5,29.8,44.7,Reported percentage
+SCV-RS,71.0,67.0,55.4,65.9,Reported percentage

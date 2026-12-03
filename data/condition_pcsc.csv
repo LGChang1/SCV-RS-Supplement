@@ -1,0 +1,4 @@
+dataset,object_pct,position_pct,relation_pct,overall_pct,aggregation_note
+RRSIS-D,71.0,67.0,55.4,65.9,Reported percentage
+RefSegRS,73.8,69.7,56.6,68.3,257 successful relation pairs out of 454
+RISBench,68.8,64.3,53.0,63.5,Reported percentage

@@ -1,0 +1,4 @@
+method,queries,correct_new,retained_original,other_wrong,rejected,correct_new_pct,retained_original_pct,other_wrong_pct,rejected_pct
+Holistic Verifier,300,126,69,36,69,42.0,23.0,12.0,23.0
+RAS + CF,300,144,57,33,66,48.0,19.0,11.0,22.0
+SCV-RS,300,177,36,21,66,59.0,12.0,7.0,22.0

@@ -1,0 +1,6 @@
+variant,PCSC_pct,Rel_PCSC_pct
+Holistic Verifier,53.8,42.5
+Without reference grounding,61.8,38.6
+Uniform fusion,60.9,50.7
+Without CF learning,44.7,29.8
+SCV-RS,65.9,55.4
